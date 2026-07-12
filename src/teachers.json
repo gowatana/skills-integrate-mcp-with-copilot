@@ -1,0 +1,12 @@
+{
+  "teachers": [
+    {
+      "username": "teacher1",
+      "password_hash": "72010c9960e08b907bf36f1309ede75c:b0bbe39af62ac9572ecdb2687c8ed17f1c613b5e33cf0186ad4c59606039c315"
+    },
+    {
+      "username": "teacher2",
+      "password_hash": "6eb023e153c17471444fdade18d247f8:ed3ef9e0f17327b35d633724534bec81e99906fb46bef048342af49e0036930c"
+    }
+  ]
+}
